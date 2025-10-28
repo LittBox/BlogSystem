@@ -5,9 +5,9 @@
                       src="https://img1.baidu.com/it/u=4097856652,4033702227&fm=253&fmt=auto&app=120&f=JPEG?w=1422&h=800"/>
         </div>
         <div class="welcome-title">
-            <div style="font-size: 30px;font-weight: bold">欢迎来到我们的学习平台</div>
-            <div style="margin-top: 10px">在这里你可以学习如何使用Java，如何搭建网站，并且与Java之父密切交流。</div>
-            <div style="margin-top: 5px">在这里你可以同性交友，因为都是男的，没有学Java的女生。</div>
+            <div style="font-size: 30px;font-weight: bold">欢迎来到我们的花农工e贷SCF平台</div>
+            <div style="margin-top: 10px">我们致力于为花卉农业产业链提供全方位的供应链金融服务，通过数字化手段连接花农、供应商和金融机构，打造高效、透明、便捷的金融生态体系。</div>
+            <div style="margin-top: 5px">以科技创新赋能花卉产业，通过智能风控、区块链技术和大数据分析，为花农和花卉企业提供定制化金融解决方案，助力中国花卉产业高质量发展。</div>
         </div>
         <div style="width: 400px;background-color: white;z-index: 1">
             <router-view v-slot="{ Component }">

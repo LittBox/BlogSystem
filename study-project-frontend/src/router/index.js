@@ -26,8 +26,34 @@ const router = createRouter({
     }, {
       path: '/index',
       name: 'index',
-      component: () => import('@/views/IndexView.vue')
-    }
+      component: () => import('@/views/IndexView.vue'),
+          children:[
+              {
+                  path: '',
+                  name: 'index-navigation',
+                  component: () => import('@/components/index/Navigation.vue')
+              }
+          ]
+    },
+
+      {
+          path: '/userinfo',
+          name: 'userinfo',
+          component: () => import('@/components/index/user_info.vue')
+      }
+      ,
+
+      {
+          path: '/contactUs',
+          name: 'contactUs',
+          component: () => import('@/components/index/contactUS.vue')
+      },
+
+      {
+          path: '/transaction',
+          name: 'transaction',
+          component: () => import('@/components/index/TransactionView.vue')
+      }
   ]
 })
 
