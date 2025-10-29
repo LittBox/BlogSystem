@@ -314,9 +314,9 @@ onMounted(() => {
   /* 背景图片设置 */
   background-image: url('https://img1.baidu.com/it/u=4097856652,4033702227&fm=253&fmt=auto&app=120&f=JPEG?w=1422&h=800');
   background-size: cover;      /* 覆盖整个容器 */
-  background-position: left bottom; /*  */
+  background-position:  center 60%; /*  */
   background-repeat: no-repeat; /* 不重复 */
-  background-attachment: fixed; /* 固定背景（可选） */
+  background-attachment:scroll; /* 固定背景（可选） */
 }
 
 .user-assets-container {
@@ -346,7 +346,7 @@ onMounted(() => {
 }
 
 .asset-card {
-  height: 140px;
+  height: 200px;
   border-radius: 12px;
   transition: all 0.3s ease;
 }

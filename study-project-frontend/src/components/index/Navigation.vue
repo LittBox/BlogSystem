@@ -1,5 +1,9 @@
 <script setup>
 import router from "@/router";
+// import { get } from '@/network/request';  // 缺少网络请求方法
+// import { ElMessage } from 'element-plus';  // 缺少ElMessage导入
+// import { useAuthStore } from '@/stores/auth';  // 缺少store
+// const store = useAuthStore();  // 获取store实例
 
 const logout = () => {
   get('/api/auth/logout', (message) => {

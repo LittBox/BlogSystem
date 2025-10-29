@@ -223,7 +223,7 @@
     <!-- 页脚 -->
     <footer class="page-footer">
       <div class="footer-content">
-        <p>版权所有 © 2024 区块链账本系统</p>
+        <p>版权所有 © 2025 贷动花开平台</p>
         <p class="rednote">rednoteID:94164635886</p>
       </div>
     </footer>
@@ -553,6 +553,7 @@ onUnmounted(() => {
   background: rgba(25, 28, 60, 0.8);
   border: 1px solid rgba(64, 224, 208, 0.2);
   backdrop-filter: blur(10px);
+
 }
 
 :deep(.el-card__header) {
@@ -847,9 +848,9 @@ onUnmounted(() => {
   /* 背景图片设置 */
   background-image: url('https://img1.baidu.com/it/u=4097856652,4033702227&fm=253&fmt=auto&app=120&f=JPEG?w=1422&h=800');
   background-size: cover;      /* 覆盖整个容器 */
-  background-position: left bottom; /*  */
+  background-position:  center 60%; /*  */
   background-repeat: no-repeat; /* 不重复 */
-  background-attachment: fixed; /* 固定背景（可选） */
+  background-attachment:scroll; /* 固定背景（可选） */
 }
 
 </style>
