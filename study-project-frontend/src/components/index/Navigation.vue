@@ -35,7 +35,7 @@ const logout = () => {
         <template #title >产品服务</template>
         <div style="background-color: #212e60">
           <el-menu-item index="/transaction" >交易看板</el-menu-item>
-          <el-menu-item index="/service/2">额度拍卖</el-menu-item>
+          <el-menu-item index="/auction">额度拍卖</el-menu-item>
         </div>
 
       </el-sub-menu>

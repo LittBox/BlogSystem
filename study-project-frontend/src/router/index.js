@@ -53,6 +53,12 @@ const router = createRouter({
           path: '/transaction',
           name: 'transaction',
           component: () => import('@/components/index/TransactionView.vue')
+      },
+
+      {
+          path: '/auction',
+          name: 'auction',
+          component: () => import('@/components/index/auction.vue')
       }
   ]
 })

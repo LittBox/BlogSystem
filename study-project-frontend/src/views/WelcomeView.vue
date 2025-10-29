@@ -5,7 +5,7 @@
                       src="https://cdnquote.futunn.com/plate-background/20230526000004738b0f8d079d3.png"/>
         </div>
         <div class="welcome-title">
-            <div style="font-size: 30px;font-weight: bold">欢迎来到“贷”动花开——信贷路由平台</div>
+            <div style="font-size: 30px;font-weight: bold">欢迎来到“贷”动花开——工e信贷路由平台</div>
             <div style="margin-top: 10px">我们致力于为花卉农业产业链提供全方位的供应链金融服务</div>
             <div style="margin-top: 5px">通过数字化手段连接花农、供应商和金融机构，打造高效、透明、便捷的金融生态体系</div>
         </div>
